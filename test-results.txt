@@ -1,0 +1,41 @@
+Test build: fixed answer 123; production source uses random answers.
+
+Inputs (one per line):
+9
+1
+112
+102
+ab3
+77777777777777777777777777777777777777777777777777777777777777777777777777777777
+456
+132
+789
+457
+1
+231
+123
+1
+0
+
+Actual output:
+=== Number Baseball ===
+1. Start  0. Quit: Choose 1 or 0.
+1. Start  0. Quit: Guess three different digits from 1 to 9.
+Guess (0 to quit): Invalid input. Enter three different digits from 1 to 9.
+Guess (0 to quit): Invalid input. Enter three different digits from 1 to 9.
+Guess (0 to quit): Invalid input. Enter three different digits from 1 to 9.
+Guess (0 to quit): Invalid input. Enter three different digits from 1 to 9.
+Guess (0 to quit): 0S 0B
+Misses: 1/3
+Guess (0 to quit): 1S 2B
+Guess (0 to quit): 0S 0B
+Misses: 2/3
+Guess (0 to quit): 0S 0B
+Misses: 3/3
+Computer wins! Answer: 123
+1. Start  0. Quit: Guess three different digits from 1 to 9.
+Guess (0 to quit): 0S 3B
+Guess (0 to quit): 3S 0B
+You win!
+1. Start  0. Quit: Guess three different digits from 1 to 9.
+Guess (0 to quit): Game over.
